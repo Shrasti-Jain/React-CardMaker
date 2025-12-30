@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+   color: #282828;
+}
+.parent {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #111;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  height: 320px;
+  width: 280px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  overflow: hidden;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.center {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.top {
+  height: 60px;
+  width: 100%;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.left {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  border: 0.1px solid #111;
+  overflow: hidden;
+}
+.left img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+button {
+  padding: 5px;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.butn {
+  display: flex;
+  gap: 5px;
+}
+.butn button {
+  border-radius: 5px;
+  background-color: #cdc9c9;
+}
+span {
+  font-size: 10px;
+  color: #c0bdbd;
+}
+.line {
+  height: 2px;
+  width: 100%;
+  background-color: rgb(224, 228, 231);
+  border-radius: 10px;
+  margin-top: 70px;
+}
+.bottom {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#apply {
+  background-color: Black;
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.bottom .l h6{
+  font-size: 10px;
+  color: #b0adad;
+}
