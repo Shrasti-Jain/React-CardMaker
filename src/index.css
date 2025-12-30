@@ -19,6 +19,9 @@ body {
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: center
+
 }
 .card {
   height: 320px;
